@@ -1,4 +1,4 @@
-# Vehicle computer
+<img src="../../assets/projects/vehicle-computer.svg" alt="Vehicle computer" width="100%">
 
 Raspberry Pi CM5 carrier board for Align Racing UiA's Formula Student car. Designed in Altium, from schematic to finished board. It ran on the car through a full competition season.
 
