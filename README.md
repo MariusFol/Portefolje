@@ -4,15 +4,13 @@ Electronics student at the University of Agder and embedded engineer at UMV Dyna
 
 ## Projects
 
-| Project | | Tools |
-|---|---|---|
-| [Vehicle computer](projects/01-vehicle-computer) | Raspberry Pi CM5 carrier board with LTE and an STM32 CAN–USB bridge, for Align Racing's Formula Student car | Altium, STM32, Linux |
-| [USB-CAN adapter](projects/02-usb-can-adapter) | STM32G4-based USB to CAN bus adapter for Align Racing | Altium, STM32, C |
-| [Long-range drone](projects/03-long-range-drone) | Autonomous drones for UMV Dynamics: airframe, electronics and an ArduPilot + CM5 companion computer setup | CAD, ArduPilot, MAVLink, LTE |
-| [IoT ocean buoy](projects/04-iot-ocean-buoy) | Self-powered buoy that measured environmental data at sea, for SoftSeaweed | MCU, cellular |
-| [3D printer](projects/05-diy-3d-printer) | Self-built 3D printer | Fusion 360, SolidWorks |
-| [CAN dashboard](projects/06-can-dashboard) | Dashboard for live CAN bus data | |
-| [Component library](projects/07-component-library) | Standard parts library for Align Racing's electronics team | Excel |
+**[Vehicle computer](projects/01-vehicle-computer)** · Raspberry Pi CM5 carrier board with LTE and an STM32 CAN–USB bridge, for Align Racing's Formula Student car\
+**[USB-CAN adapter](projects/02-usb-can-adapter)** · STM32G4-based USB to CAN bus adapter for Align Racing\
+**[Long-range drone](projects/03-long-range-drone)** · Autonomous drones for UMV Dynamics: airframe, electronics and an ArduPilot + CM5 companion computer setup\
+**[IoT ocean buoy](projects/04-iot-ocean-buoy)** · Self-powered buoy that measured environmental data at sea, for SoftSeaweed\
+**[3D printer](projects/05-diy-3d-printer)** · Self-built 3D printer\
+**[CAN dashboard](projects/06-can-dashboard)** · Dashboard for live CAN bus data\
+**[Component library](projects/07-component-library)** · Standard parts library for Align Racing's electronics team
 
 ## Experience
 
