@@ -1,4 +1,4 @@
-# Long-range drone
+<img src="../../assets/projects/long-range-drone.svg" alt="Long-range drone" width="100%">
 
 Drones designed from scratch at UMV Dynamics, one of them fully autonomous.
 
