@@ -1,4 +1,4 @@
-# IoT ocean buoy
+<img src="../../assets/projects/iot-ocean-buoy.svg" alt="IoT ocean buoy" width="100%">
 
 Self-powered, microcontroller-based buoy for SoftSeaweed AS. It measured environmental data in rough seas and was controlled from the cloud over the mobile network. The prototype was sold to a customer in Japan.
 
