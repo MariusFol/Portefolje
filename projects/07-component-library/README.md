@@ -1,4 +1,4 @@
-# Component library
+<img src="../../assets/projects/component-library.svg" alt="Component library" width="100%">
 
 Standard parts library for Align Racing UiA's electronics team, so new boards reuse the same proven, easy-to-source parts.
 
