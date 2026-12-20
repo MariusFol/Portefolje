@@ -1,4 +1,4 @@
-# CAN dashboard
+<img src="../../assets/projects/can-dashboard.svg" alt="CAN dashboard" width="100%">
 
 Dashboard for reading and displaying live CAN bus data.
 
