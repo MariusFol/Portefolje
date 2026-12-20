@@ -1,4 +1,4 @@
-# USB-CAN adapter
+<img src="../../assets/projects/usb-can-adapter.svg" alt="USB-CAN adapter" width="100%">
 
 USB to CAN bus adapter for Align Racing UiA, built around an STM32G4. Lets the team read and send CAN traffic on the car from a laptop.
 
