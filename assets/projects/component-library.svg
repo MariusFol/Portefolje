@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+<rect width="600" height="200" rx="12" fill="#0D1117"/>
+<g fill="none" stroke="#B87333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7">
+<path d="M400 65 H460 L490 95 H540 L570 65 H600"/>
+<path d="M440 150 H520 L550 120 H600"/>
+</g>
+<g fill="#0D1117" stroke="#B87333" stroke-width="2" opacity="0.9"><circle cx="400" cy="65" r="4"/><circle cx="440" cy="150" r="4"/></g>
+<text x="40" y="100" font-family="'Segoe UI','Inter',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="600" fill="#F0F6FC">Component library</text>
+<text x="41" y="132" font-family="'Segoe UI','Inter',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#8B949E">Align Racing · standard parts</text>
+</svg>
