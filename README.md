@@ -11,8 +11,8 @@ Electronics student at the University of Agder and embedded engineer at UMV Dyna
 | [Long-range drone](projects/03-long-range-drone) | Autonomous drones for UMV Dynamics: airframe, electronics and an ArduPilot + CM5 companion computer setup | CAD, ArduPilot, MAVLink, LTE |
 | [IoT ocean buoy](projects/04-iot-ocean-buoy) | Self-powered buoy that measured environmental data at sea, for SoftSeaweed | MCU, cellular |
 | [3D printer](projects/05-diy-3d-printer) | Self-built 3D printer | Fusion 360, SolidWorks |
-| [CAN dashboard](projects/06-can-dashboard) | Dashboard for live CAN bus data | — |
-| [Component library](projects/07-component-library) | Standard parts library for Align Racing's electronics team | — |
+| [CAN dashboard](projects/06-can-dashboard) | Dashboard for live CAN bus data | |
+| [Component library](projects/07-component-library) | Standard parts library for Align Racing's electronics team | Excel |
 
 ## Experience
 
